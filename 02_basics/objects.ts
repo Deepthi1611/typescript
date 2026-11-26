@@ -25,6 +25,9 @@ function createCourse():{name: string, price: number} {
     return {name:'Deepthi', price:100}
 }
 
+
+// type alias
+// we can create a type and use it multiple times
 type user = {
     name: string,
     email: string,

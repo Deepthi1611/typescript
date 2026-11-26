@@ -29,11 +29,11 @@ class User {
     }
     // we need to add prefix get for getters
     // getters are used for both private and public properties - but generally used for private properties
-    get getEmail(){
+    get getEmail(): string {
         return this.email
     }
     // we need to add set as prefix for setters
-    // setters and getters cannot have return type
+    // setters cannot have return type not even void
     set setEmail(email: string){
         this.email = email
     }

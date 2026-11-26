@@ -20,6 +20,8 @@ enum seatChoice3 {
     MIDDLE = 'MIDDLE',
     WINDOW = 20,
     FOURTH
-} 
+}
+
+// To remove all the unwanted code that is generated in the JS of this TS file add const before enum
 
 const choice = seatChoice.AISLE

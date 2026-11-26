@@ -30,7 +30,7 @@ class Youtube implements TakePhoto, Story {
         public cameraMode:string,
         public filter: string,
         public burst: number,
-        public short: string
+        public short: string // we can add more than what's necessary - defined in the interface
     ){
         
     }
